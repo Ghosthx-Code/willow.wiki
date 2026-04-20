@@ -11,3 +11,11 @@ func main() ? <- i32 {
     printfl:("Hello world")?;
 }
 ```
+
+## Install
+```bash
+sudo apt update
+sudo apt install git
+
+git clone https://github.com/Ghosthx-Code/willow
+```
