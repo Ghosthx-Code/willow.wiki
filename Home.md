@@ -1,6 +1,6 @@
 ### Welcome to the willow wiki!
 
-## Here is so syntax
+Here is some syntax
 
 ```c
 @define <willow>
