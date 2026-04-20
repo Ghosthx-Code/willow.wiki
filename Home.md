@@ -28,3 +28,17 @@ func main() ? <- i32 {
 * [ 1 ] Making the best lang
 * [ 2 ] Making the fasts lang
 * [ 3 ] Making Willow have system level programming
+
+# `To Install`
+
+```bash
+sudo apt update
+sudo apt install gcc git
+
+git clone https://github.com/Ghosthx-Code/willow.git
+cd willow
+
+mv willow/ .
+make clean
+make
+```
