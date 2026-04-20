@@ -1,1 +1,30 @@
-Welcome to the willow wiki!
+# `Willow: Home`
+
+Welcome to Willows wiki. 
+Here We go over the syntax, goals, etc 
+
+# `Coding Langs`
+
+* [ 1 ] C
+* [ 2 ] Makefile
+
+# `Syntax`
+
+```c
+@define <willow>
+
+func main() ? <- i32 { 
+     i32: x = 42?;
+     @ret x?;
+}
+
+-- returns 42
+
+```
+* For more syntax go to the syntax page.
+
+# `goals`
+
+* [ 1 ] Making the best lang
+* [ 2 ] Making the fasts lang
+* [ 3 ] Making Willow have system level programming
