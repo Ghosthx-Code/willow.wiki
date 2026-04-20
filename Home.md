@@ -1,16 +1,15 @@
-### Welcome to the willow wiki!
+# Willow
 
-Here is some syntax
+## Project Overview
+Willow is a powerful project tool designed to simplify and streamline your workflow. It provides a flexible framework for managing tasks, collaborating with teams, and organizing your projects efficiently.
 
-```c
-@define <willow>
+## Syntax Examples
+```markdown
+# Example of a Task
+- [ ] Task 1: Description
+- [x] Task 2: Completed
 
-func main() ? <- i32 {
-     i8*: user = inputfl:("Enter your name: ")?;
-     if (user == "Ghost") ? <- i8* {
-         printfl:("Hello Ghost!")?;
-     }else ? <- i8* {
-         printfl:("Hello %v", user)?;
-     }
-}
-```
+## Code Snippet Example
+```python
+def hello_world():
+    print("Hello, World!")
