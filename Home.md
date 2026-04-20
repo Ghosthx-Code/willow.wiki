@@ -18,4 +18,8 @@ sudo apt update
 sudo apt install git
 
 git clone https://github.com/Ghosthx-Code/willow
+cd willow
+
+make clean
+make 
 ```
