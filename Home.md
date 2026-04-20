@@ -19,6 +19,7 @@ sudo apt install git
 
 git clone https://github.com/Ghosthx-Code/willow
 cd willow
+mv willow/ .
 
 make clean
 make 
