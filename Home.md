@@ -10,6 +10,10 @@ Willow is a powerful project tool designed to simplify and streamline your workf
 - [x] Task 2: Completed
 
 ## Code Snippet Example
-```python
-def hello_world():
-    print("Hello, World!")
+```c
+@define <willow>
+
+func main() ? <- i32 {
+    printfl:("Hello world")?;
+}
+```
