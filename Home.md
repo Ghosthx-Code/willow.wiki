@@ -7,6 +7,11 @@ Here We go over the syntax, goals, etc
 
 * [ 1 ] C
 * [ 2 ] Makefile
+* [ 3 ] Rust
+* [ 4 ] LLVM
+* [ 5 ] python
+* [ 6 ] toml
+* [ 7 ] java
 
 # `Syntax`
 
