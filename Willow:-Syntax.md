@@ -96,6 +96,7 @@ func main() ? <- i32 {
 @define <willow>
 
 func print(i8*: x) ? <- i8* {
+     mut* x; -- you have to make it mut before you can print it
      printfl:("%v\n", x)?;
 }
 
@@ -111,6 +112,7 @@ func main() ? <- i32 {
 @define <willow>
 
 func input(i8*: x) ? <- i8* ? -> i8* {
+     mut* x;
      @ret inputfl("%v\n", x)?;
 }
 
