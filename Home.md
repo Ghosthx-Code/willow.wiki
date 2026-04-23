@@ -44,6 +44,9 @@ sudo apt install gcc git
 git clone https://github.com/Ghosthx-Code/willow.git
 cd willow
 
+gcc build/oak.c -o oak
+mv oak /usr/local/bin/
+
 mv willow/ .
 make clean
 make
