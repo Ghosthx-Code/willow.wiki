@@ -51,3 +51,13 @@ mv willow/ .
 make clean
 make
 ```
+
+# `How To Use Oak`
+```bash
+oak --build-new project-name
+# makes a folder called project-name, project-name can be anything
+
+oak --build-new-lib project-name lib
+# in the folder it makes a folder called libarys and the lib will be a folder name like:
+oak --build-new-lib project-name x4
+```
